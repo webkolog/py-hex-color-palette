@@ -3,21 +3,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python: 3.x](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
 [![CI](https://github.com/webkolog/py-hex-color-palette/actions/workflows/python-tests.yml/badge.svg)](https://github.com/webkolog/py-hex-color-palette/actions)
-
-<!-- GitHub Actions Test Status Badge -->
 [![Run Tests](https://github.com/webkolog/py-hex-color-palette/actions/workflows/test.yml/badge.svg)](https://github.com/webkolog/py-hex-color-palette/actions)
-
-<!-- Python Version Compatibility -->
-[![Python Version](https://img.shields.io/badge/python-%3E%3D%203.6-3776AB.svg)](https://www.python.org/)
-
-<!-- License Badge -->
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
-<!-- Latest Release -->
 [![Latest Stable Version](https://img.shields.io/github/v/release/webkolog/py-hex-color-palette?color=blue)](https://github.com/webkolog/py-hex-color-palette/releases)
 
-<!-- Downloads Badge -->
-[![Total Downloads](https://img.shields.io/github/downloads/webkolog/py-hex-color-palette/total.svg)](https://github.com/webkolog/py-hex-color-palette/releases)
 
 **Version:** 1.0
 
